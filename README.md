@@ -34,5 +34,3 @@ Full-stack and IoT developer and co-founder at **[SuperJupiter](https://www.supe
 <p align="left">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=LlamaPony&theme=tokyonight&hide_border=true&background=0D1117&ring=2EA043&fire=2EA043&currStreakLabel=C9D1D9" alt="GitHub Streak" />
 </p>
-
-![Profile Views](https://komarev.com/ghpvc/?username=LlamaPony&color=2ea043&style=flat-square&label=VIEWS)
