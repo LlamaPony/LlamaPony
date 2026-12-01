@@ -3,7 +3,7 @@
 Full-stack and IoT developer and co-founder at **[SuperJupiter](https://www.superjupiter.net)**, where we build custom operational platforms, web apps, mobile apps, connected device software, and AI tools. Most of my day-to-day work lives in private repositories, turning real-world workflows into clean, reliable software.
 
 ---
-
+<!--
 ### Core Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-181717?style=flat-square&logo=typescript&logoColor=3178C6)
@@ -22,6 +22,7 @@ Full-stack and IoT developer and co-founder at **[SuperJupiter](https://www.supe
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-181717?style=flat-square&logo=ubuntu&logoColor=E95420)
 
 ---
+-->
 
 ### Currently
 
